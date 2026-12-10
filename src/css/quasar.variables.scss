@@ -1,25 +1,77 @@
-// Quasar Sass (& SCSS) Variables
-// --------------------------------------------------
-// To customize the look and feel of this app, you can override
-// the Sass/SCSS variables found in Quasar's source Sass/SCSS files.
+// Quasar Variables - Dark Moody Theme
+// Override Quasar's defaults with our design tokens
 
-// Check documentation for full list of Quasar variables
+// Color palette - Dark theme with warm amber accent
+$primary: #d48b2e; // Amber - primary actions
+$secondary: #7a7062; // Muted warm grey - secondary actions
+$accent: #e8a84a; // Bright amber - highlights
+$dark: #0d0c0a; // Deep background
+$dark-page: #0d0c0a; // Page background
+$positive: #3da86d; // Success
+$negative: #d45d4e; // Error
+$warning: #d4a84e; // Warning
+$info: #5ba4d4; // Info
 
-// Your own variables (that are declared here) and Quasar's own
-// ones will be available out of the box in your .vue/.scss/.sass files
+// Light theme (kept for reference, but we're dark-first)
+$primary-light: #c97a3f;
+$secondary-light: #5a5247;
+$background: #f8f5f0;
 
-// It's highly recommended to change the default colors
-// to match your app's branding.
-// Tip: Use the "Theme Builder" on Quasar's documentation website.
+// Dark theme - our default
+$dark-primary: #d48b2e;
+$dark-secondary: #7a7062;
+$dark-accent: #e8a84a;
+$dark-background: #0d0c0a;
 
-$primary: #1976d2;
-$secondary: #26a69a;
-$accent: #9c27b0;
+// Neutral palette - warm dark greys
+$black: #000000;
+$white: #ffffff;
+$grey-1: #1a1714; // Card bg
+$grey-2: #221e1a; // Hover bg
+$grey-3: #2a2520; // Subtle borders
+$grey-4: #3a332c; // Default borders
+$grey-5: #4a4036; // Strong borders
+$grey-6: #5a5044; // Muted elements
+$grey-7: #7a7062; // Secondary text
+$grey-8: #b8aea0; // Tertiary text
+$grey-9: #f5f0e8; // Primary text
 
-$dark: #1d1d1d;
-$dark-page: #121212;
+// Typography
+$typography-family:
+  'Space Grotesk',
+  'Inter',
+  -apple-system,
+  BlinkMacSystemFont,
+  'Segoe UI',
+  sans-serif;
+$typography-headline: 'Syne', 'Space Grotesk', sans-serif;
 
-$positive: #21ba45;
-$negative: #c10015;
-$info: #31ccec;
-$warning: #f2c037;
+// Border radius
+$border-radius: 8px;
+$border-radius-sm: 4px;
+$border-radius-lg: 12px;
+$border-radius-xl: 16px;
+
+// Layout
+$layout-container-width: 1280px;
+$layout-header-height: 72px;
+
+// Buttons
+$button-radius: 8px;
+$button-height: 44px;
+$button-padding: 0 1.5rem;
+$button-font-weight: 500;
+
+// Cards
+$card-border-radius: 12px;
+$card-margin: 0;
+$card-padding: 1.5rem;
+
+// Form
+$input-border-radius: 8px;
+$input-height: 48px;
+$input-padding: 0 1rem;
+
+// Animations
+$transition-duration: 0.2s;
+$transition-timing: cubic-bezier(0.4, 0, 0.2, 1);

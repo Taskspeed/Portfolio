@@ -14,20 +14,12 @@ export default defineConfig((/* ctx */) => {
     boot: [],
 
     // https://v2.quasar.dev/quasar-cli-vite/quasar-config-file#css
-    css: ['app.scss'],
-
+      css: ['app.scss', 'portfolio.css'],
     // https://github.com/quasarframework/quasar/tree/dev/extras
-    extras: [
-      // 'ionicons-v4',
-      // 'mdi-v7',
-      // 'fontawesome-v7',
-      // 'eva-icons',
-      // 'themify',
-      // 'line-awesome',
+    extras: ['mdi-v7', 'fontawesome-v7', 'roboto-font', 'material-icons'],
 
-      'roboto-font', // optional, you are not bound to it
-      'material-icons', // optional, you are not bound to it
-    ],
+    // Font loading from Google Fonts
+    font: 'Inter',
 
     // https://v2.quasar.dev/quasar-cli-vite/quasar-config-file#build
     build: {
@@ -68,6 +60,28 @@ export default defineConfig((/* ctx */) => {
           { server: false },
         ],
       ],
+
+      // Custom Vite configuration with path aliases and design tokens
+      viteConfig: {
+        resolve: {
+          alias: {
+            '@': '/src',
+            '@pages': '/src/pages',
+            '@components': '/src/components',
+            '@assets': '/src/assets',
+            '@css': '/src/css',
+          },
+        },
+        css: {
+          preprocessorOptions: {
+            scss: {
+              additionalData: `
+                @import "@/css/design-tokens.scss";
+              `,
+            },
+          },
+        },
+      },
     },
 
     // https://v2.quasar.dev/quasar-cli-vite/quasar-config-file#devserver
@@ -75,6 +89,7 @@ export default defineConfig((/* ctx */) => {
       // vueDevtools: true,
       // https: true,
       open: true, // opens browser window automatically
+      port: 200,
     },
 
     // https://v2.quasar.dev/quasar-cli-vite/quasar-config-file#framework

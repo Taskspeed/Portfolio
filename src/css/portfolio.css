@@ -1,0 +1,133 @@
+:root {
+  --honey-gold: #d4af37;
+}
+
+.pf-page {
+  background: #000;
+  color: #fff;
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+.pf-container {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 clamp(1.5rem, 4vw, 3rem);
+  box-sizing: border-box;
+}
+
+.pf-section {
+  padding: 5rem 0;
+  border-bottom: 1px solid #111827;
+}
+
+.pf-section--last {
+  border-bottom: none;
+}
+
+.pf-h1 {
+  margin: 0 0 1.5rem;
+  font-family: 'Syne', sans-serif;
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  color: #fff;
+}
+
+.pf-h2 {
+  margin: 0 0 1rem;
+  font-family: 'Syne', sans-serif;
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 700;
+  line-height: 1.15;
+  color: #fff;
+}
+
+.pf-lead {
+  max-width: 42rem;
+  margin: 0;
+  font-size: 1.125rem;
+  line-height: 1.7;
+  color: #9ca3af;
+}
+
+.pf-header {
+  margin-bottom: 3rem;
+}
+
+.pf-header--center {
+  text-align: center;
+}
+
+.pf-header--center .pf-lead {
+  margin: 0 auto;
+}
+
+.pf-card {
+  background: #111;
+  border: 1px solid #333;
+  border-radius: 1.5rem;
+  padding: 2rem;
+  transition: all 0.2s ease;
+}
+
+.pf-card:hover {
+  border-color: #444;
+}
+
+.pf-icon-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 1rem;
+  background: #1a1a1a;
+  color: #d1d5db;
+}
+
+.pf-chip {
+  display: inline-block;
+  padding: 0.25rem 0.625rem;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  border-radius: 0.375rem;
+  background: rgba(212, 175, 55, 0.12);
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  color: var(--honey-gold);
+}
+
+.pf-link-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.25rem;
+  border: 1px solid #374151;
+  border-radius: 0.75rem;
+  color: #d1d5db;
+  text-decoration: none;
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1;
+  transition: all 0.2s ease;
+}
+
+.pf-link-btn:hover {
+  border-color: var(--honey-gold);
+  background: #111;
+  color: var(--honey-gold);
+}
+
+.pf-icon {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pf-card,
+  .pf-link-btn {
+    transition: none;
+  }
+}
