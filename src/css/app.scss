@@ -859,7 +859,7 @@ code:not(pre code) {
   color: var(--color-text-primary) !important;
 }
 
-.q-field__native:placeholder {
+.q-field__native::placeholder {
   color: var(--color-text-muted) !important;
 }
 
